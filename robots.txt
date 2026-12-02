@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /print/
+
+Sitemap: https://compete-track-win.com/sitemap.xml

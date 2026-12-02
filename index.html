@@ -2,216 +2,239 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Compete. Track. Win. — Verified Fitness Competition & Training Plans</title>
-<meta name="description" content="Verified fitness competition and custom training plans. Head-to-head Call Outs, group challenges, and a plan built from your own numbers — verified from Apple Health." />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Compete. Track. Win. — Fitness Challenges &amp; Training Plans</title>
+<meta name="description" content="Fitness challenges with friends where only Apple Health workouts count. Live leaderboards, free weekly step challenges and training plans from 5K to marathon." />
+<link rel="canonical" href="https://compete-track-win.com/" />
+<meta name="theme-color" content="#121417" />
+<meta name="color-scheme" content="dark" />
 <meta name="apple-itunes-app" content="app-id=6759311183" />
-<meta property="og:title" content="Compete. Track. Win. — Verified Fitness Competition & Training Plans" />
-<meta property="og:description" content="Verified fitness competition and custom training plans. Head-to-head Call Outs, group challenges, and a plan built from your own numbers — verified from Apple Health." />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta property="og:type" content="website" />
-<meta property="og:image" content="https://compete-track-win.com/og-callout.png" />
+<meta property="og:site_name" content="Compete. Track. Win." />
+<meta property="og:url" content="https://compete-track-win.com/" />
+<meta property="og:title" content="Compete. Track. Win. — Verified fitness challenges &amp; training plans" />
+<meta property="og:description" content="Challenge friends on a live leaderboard where only Apple Health workouts count. Train with a plan built from your own numbers. Free to download on iPhone." />
+<meta property="og:image" content="https://compete-track-win.com/og-home.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Leaderboard and Training Plan screens from the Compete. Track. Win. iPhone app" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Compete. Track. Win. — Verified fitness challenges &amp; training plans" />
+<meta name="twitter:description" content="Challenge friends on a live leaderboard where only Apple Health workouts count. Train with a plan built from your own numbers." />
+<meta name="twitter:image" content="https://compete-track-win.com/og-home.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&display=swap" />
+<link rel="preload" as="image" type="image/webp" href="/img/2-board.webp" fetchpriority="high" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://compete-track-win.com/#org","name":"Compete. Track. Win.","url":"https://compete-track-win.com/","logo":"https://compete-track-win.com/mark_volt.png","email":"leadership@compete-track-win.com"},
+{"@type":"WebSite","@id":"https://compete-track-win.com/#site","name":"Compete. Track. Win.","url":"https://compete-track-win.com/","publisher":{"@id":"https://compete-track-win.com/#org"}},
+{"@type":"MobileApplication","@id":"https://compete-track-win.com/#app","name":"Compete. Track. Win.","description":"Group fitness challenges and head-to-head Call Outs on live leaderboards where only workouts recorded through Apple Health count, plus a Training Plan, a Steps Plan and a private Weight Plan.","url":"https://compete-track-win.com/","operatingSystem":"iOS","availableOnDevice":"iPhone","applicationCategory":"HealthApplication","downloadUrl":"https://apps.apple.com/app/id6759311183","installUrl":"https://apps.apple.com/app/id6759311183","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"screenshot":["https://compete-track-win.com/img/2-board.jpg","https://compete-track-win.com/img/4-training-plan.jpg"],"publisher":{"@id":"https://compete-track-win.com/#org"}}]}
+</script>
 <style>
   :root{
-    --bg:#16181C; --surface:#1E2128; --raised:#23272F; --hairline:#2A2E36;
-    --volt:#C6FF2E; --on-volt:#16181C; --text:#F4F6F7; --muted:#8A9099; --amber:#EFA13C;
-    --maxw:1080px;
+    --bg:#121417; --surface:#1B1E24; --raised:#23272F; --hairline:#2A2E36;
+    --volt:#C6FF2E; --on-volt:#16181C; --text:#F4F6F7; --body:#A4AAB3; --muted:#8A9099;
+    --disp:"Barlow Condensed","SF Pro Display","Helvetica Neue",Arial,sans-serif;
+    --gut:max(20px,env(safe-area-inset-left,0px));
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;scroll-padding-top:76px}
-  body{
-    background:var(--bg);color:var(--text);
+  html{scroll-padding-top:24px}
+  @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{background:var(--bg);color:var(--text);
     font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    line-height:1.55;-webkit-font-smoothing:antialiased;
-  }
+    font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   a{color:inherit;text-decoration:none}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-  .eyebrow{
-    color:var(--volt);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-  }
-  .muted{color:var(--muted)}
-  /* typography: prevent orphans/widows where supported */
+  img{max-width:100%}
+  :focus-visible{outline:3px solid var(--volt);outline-offset:3px;border-radius:6px}
+  .btn:focus-visible{outline-color:var(--text)}
+  .wrap{max-width:1120px;margin:0 auto;padding-left:var(--gut);padding-right:max(20px,env(safe-area-inset-right,0px))}
+  h1,h2,.amt,.num{font-family:var(--disp);font-weight:700;text-transform:uppercase}
   h1,h2,h3{text-wrap:balance}
   p,li{text-wrap:pretty}
+  .eyebrow{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;display:inline-flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:16px;height:2px;background:var(--volt)}
 
-  /* nav */
-  header{position:sticky;top:0;z-index:20;background:rgba(22,24,28,.82);
-    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--hairline)}
-  nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{display:flex;align-items:center;gap:11px;font-weight:600;letter-spacing:.04em}
-  .brand svg{width:30px;height:30px;display:block}
-  .brand .word{font-size:15px}
-  .brand .word b{color:var(--volt);font-weight:600}
-  .navlinks{display:flex;align-items:center;gap:30px}
-  .navlinks a{font-size:14px;color:var(--muted)}
-  .navlinks a:hover{color:var(--text)}
-  /* .navlinks a (0,1,1) outranks .btn (0,1,0) — without this the volt pill gets muted grey text */
-  .navlinks .btn, .navlinks .btn:hover{color:var(--on-volt)}
-  .btn{display:inline-block;background:var(--volt);color:var(--on-volt);font-weight:600;font-size:14px;
-    padding:11px 20px;border-radius:11px;border:0;cursor:pointer;transition:transform .12s ease,filter .12s ease}
-  .btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
-  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--hairline)}
-  .btn.ghost:hover{border-color:var(--volt);filter:none}
-  @media(max-width:680px){.navlinks .lnk{display:none}}
+  /* header: brand + one action */
+  header{border-bottom:1px solid var(--hairline)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:.03em;min-height:44px}
+  .brand svg{width:28px;height:28px;display:block}
+  .navlinks{display:flex;align-items:center;gap:26px}
+  .navlinks .lnk{font-size:14px;color:var(--body);padding:12px 0}
+  .navlinks .lnk:hover{color:var(--text)}
+  @media(max-width:760px){.navlinks .lnk{display:none}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--volt);color:var(--on-volt);
+    font-weight:650;font-size:17px;min-height:56px;padding:0 28px;border-radius:14px;touch-action:manipulation;
+    box-shadow:0 10px 30px -10px rgba(198,255,46,.5);transition:transform .12s ease,filter .12s ease}
+  .btn.sm{min-height:44px;font-size:14.5px;padding:0 18px;border-radius:11px;box-shadow:none}
+  @media(hover:hover){.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}}
 
   /* hero */
-  .hero{padding:84px 0 64px;text-align:center;position:relative;overflow:hidden}
-  .hero .shield{width:96px;height:96px;margin:0 auto 26px;display:block;filter:drop-shadow(0 12px 40px rgba(198,255,46,.18))}
-  .hero h1{font-size:clamp(36px,6vw,64px);line-height:1.04;letter-spacing:-.02em;font-weight:700;margin:18px auto 0;text-wrap:balance}
+  .hero{position:relative;isolation:isolate;overflow:hidden;padding:36px 0 0;text-align:center;
+    background:radial-gradient(60% 46% at 50% 82%,rgba(198,255,46,.15),transparent 70%),linear-gradient(180deg,#121417 0%,#16181C 100%)}
+  .hero::before{content:"";position:absolute;inset:0;z-index:-1;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:56px 56px;
+    -webkit-mask-image:radial-gradient(70% 60% at 50% 72%,#000 0%,transparent 75%);mask-image:radial-gradient(70% 60% at 50% 72%,#000 0%,transparent 75%)}
+  .hero h1{font-size:clamp(46px,12.6vw,96px);line-height:.92;letter-spacing:.005em;margin-top:14px}
   .hero h1 .v{color:var(--volt);display:block}
-  .hero p.sub{font-size:clamp(16px,2.2vw,20px);color:var(--muted);max-width:60ch;margin:22px auto 0}
-  .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
-  .herofine{color:var(--muted);font-size:13.5px;margin-top:16px}
-  /* Mobile hero compaction: keeps the App Store CTA above the fold on SE-class
-     iPhones (375×667 ⇒ ~548px visible in Safari) even with the Smart App Banner. */
-  @media(max-width:680px){
-    .hero{padding:44px 0 56px}
-    .hero .shield{width:72px;height:72px;margin-bottom:16px}
-    .hero h1{margin-top:14px}
-    .hero p.sub{margin-top:16px}
-    .cta-row{margin-top:26px}
-  }
-  .cta-row .btn{padding:14px 26px;font-size:15px}
-  .activities{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:46px}
-  .chip{background:var(--surface);border:1px solid var(--hairline);border-radius:999px;padding:7px 15px;font-size:13px;color:var(--muted)}
+  .hero .sub{color:var(--body);font-size:clamp(16px,2vw,19px);max-width:34em;margin:16px auto 0}
+  .hero .cta{margin-top:22px}
+  .fine{color:var(--muted);font-size:14px;margin-top:12px}
+  .deskget{display:none}
+  @media(max-width:680px){.hero .cta .btn{width:100%}}
 
-  /* section heads */
-  section.band{padding:72px 0;border-top:1px solid var(--hairline)}
-  .sechead{text-align:center;margin-bottom:48px}
-  .sechead h2{font-size:clamp(26px,3.6vw,38px);letter-spacing:-.015em;font-weight:700}
-  .sechead p{color:var(--muted);margin-top:12px;font-size:16px}
+  /* device frame: every dimension derives from --w, so nothing shifts */
+  .device{--w:270px;--bezel:calc(var(--w)*.034);width:var(--w);padding:var(--bezel);position:relative;flex:none;
+    border-radius:calc(var(--w)*.17);background:linear-gradient(145deg,#454a54 0%,#0b0c0f 38%,#2a2e36 100%);
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),0 0 0 1px #000,0 50px 90px -30px rgba(0,0,0,.85),0 0 140px -40px rgba(198,255,46,.28)}
+  .device img{display:block;width:100%;height:auto;aspect-ratio:660/1434;border-radius:calc(var(--w)*.138);background:#16181C}
+  .device::after{content:"";position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--bezel) + var(--w)*.028);
+    width:calc(var(--w)*.27);height:calc(var(--w)*.076);border-radius:99px;background:#000}
+
+  .cluster{position:relative;display:flex;justify-content:center;margin-top:34px;height:calc(62vw*1.42);max-height:520px;overflow:hidden;
+    -webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+  @media(max-width:959px){.cluster{margin-left:calc(-1*var(--gut));margin-right:calc(-1*max(20px,env(safe-area-inset-right,0px)))}}
+  .cluster .device{--w:min(62vw,300px)}
+  .cluster .back{position:absolute;top:7%;left:50%;--w:min(52vw,250px);filter:brightness(.5) saturate(.8);z-index:-1}
+  .cluster .back.l{transform:translateX(-122%) rotate(-7deg)}
+  .cluster .back.r{transform:translateX(22%) rotate(7deg)}
+  @media(min-width:960px){
+    .hero{padding-top:72px;text-align:left}
+    .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+    .hero .sub{margin-left:0}
+    .cluster{margin-top:0;height:600px;max-height:none}
+    .cluster .device{--w:320px}.cluster .back{--w:268px}
+    .deskget{display:flex;align-items:center;gap:16px;margin-top:26px;color:var(--body);font-size:14.5px}
+    .qr{width:104px;height:104px;border-radius:10px;flex:none;display:block}
+  }
+
+  /* facts strip */
+  .facts{border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);background:#14161A}
+  .facts ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr)}
+  .facts li{padding:18px 12px;text-align:center;color:var(--body);font-size:14.5px}
+  .facts li + li{border-left:1px solid var(--hairline)}
+  .facts b{display:block;color:var(--text);font-weight:600;font-size:15.5px}
+  @media(max-width:680px){.facts ul{grid-template-columns:1fr}.facts li + li{border-left:0;border-top:1px solid var(--hairline)}.facts li{padding:13px 12px}}
+
+  section.band{padding:76px 0}
+  @media(min-width:960px){section.band{padding:120px 0}}
+  .sechead{margin-bottom:36px;max-width:680px}
+  .sechead h2,.final h2{font-size:clamp(36px,5.2vw,60px);line-height:.95;margin-top:12px}
+  .sechead p{color:var(--body);margin-top:14px}
+  .alt{background:#14161A}
 
   /* steps */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .step{background:var(--surface);border:1px solid var(--hairline);border-radius:18px;padding:30px 26px}
-  .step .num{font-feature-settings:"tnum";font-variant-numeric:tabular-nums;font-size:34px;font-weight:700;color:var(--volt);line-height:1}
-  .step h3{font-size:18px;margin:16px 0 8px;font-weight:600}
-  .step p{color:var(--muted);font-size:15px}
-  @media(max-width:760px){.steps{grid-template-columns:1fr}}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+  .step .num{font-size:52px;line-height:1;color:var(--volt)}
+  .step h3{font-size:19px;font-weight:600;letter-spacing:-.01em;margin:10px 0 6px}
+  .step p{color:var(--body);font-size:16px}
+  @media(max-width:760px){.steps{grid-template-columns:1fr;gap:26px}.step{display:grid;grid-template-columns:48px 1fr;column-gap:8px}.step .num{grid-row:span 2;font-size:44px}.step h3{margin-top:4px}}
 
-  /* features */
-  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .feat{background:var(--surface);border:1px solid var(--hairline);border-radius:16px;padding:26px 22px}
-  .feat .ic{width:42px;height:42px;border-radius:11px;background:var(--raised);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:16px}
-  .feat h3{font-size:16px;font-weight:600;margin-bottom:7px}
-  .feat h3 .pro{font-size:11px;color:var(--volt);border:1px solid var(--volt);border-radius:6px;padding:1px 6px;margin-left:8px;letter-spacing:.06em;vertical-align:middle}
-  .feat p{color:var(--muted);font-size:14.5px}
-  @media(max-width:880px){.features{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:560px){.features{grid-template-columns:1fr}}
+  /* two-column feature */
+  .pillar{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .pillar .shot{display:flex;justify-content:center}
+  .pillar h3{font-size:19px;font-weight:600;letter-spacing:-.01em;margin-bottom:6px}
+  .rows{display:flex;flex-direction:column}
+  .rows > div{padding:20px 0;border-top:1px solid var(--hairline)}
+  .rows > div:last-child{border-bottom:1px solid var(--hairline)}
+  .rows p{color:var(--body);font-size:16px}
+  @media(max-width:860px){.pillar{grid-template-columns:1fr;gap:36px}.pillar .shot{order:2}}
 
-  /* open challenges — the weekly opens */
-  .opens{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;max-width:880px;margin:0 auto}
-  .opencard[hidden]{display:none}
-  .opencard{background:var(--surface);border:1px solid var(--hairline);border-radius:16px;padding:26px 22px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-  .opencard .openeyebrow{color:var(--volt);font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
-  .opencard h3{font-size:18px;font-weight:700}
-  .opencard p{color:var(--muted);font-size:14.5px;flex:1}
-  .opencard .openmeta{color:var(--text);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
-  .opencard .btn{margin-top:4px}
-  .opensnote{color:var(--muted);font-size:13.5px;margin-top:18px;text-align:center;max-width:64ch;margin-left:auto;margin-right:auto}
-  @media(max-width:880px){.opens{grid-template-columns:1fr;max-width:440px;margin:0 auto}}
+  /* weekly opens */
+  .opens{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .card{background:linear-gradient(180deg,#1E2128,#191C21);border-radius:24px;padding:30px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
+  .card h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
+  .card .tag{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+  .card p{color:var(--body);font-size:16px;margin-top:8px}
+  .next{display:inline-flex;align-items:center;gap:9px;margin-top:22px;color:var(--text);font-size:15px;font-weight:600}
+  .next::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--volt)}
+  .after{margin-top:28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;color:var(--body);font-size:15.5px}
+  @media(max-width:760px){.opens{grid-template-columns:1fr}.after .btn{width:100%}}
 
-  /* money statement */
-  .money{background:var(--surface);border:1px solid var(--hairline);border-radius:22px;padding:48px 40px;text-align:center}
-  /* must FOLLOW the base .money rule — same specificity, source order decides */
-  @media(max-width:560px){.money{padding:36px 22px}}
-  .money .eyebrow{color:var(--volt)}
-  .money h2{font-size:clamp(24px,3.2vw,34px);margin:14px auto 16px;max-width:30ch;letter-spacing:-.015em}
-  .money p{color:var(--muted);max-width:64ch;margin:0 auto;font-size:16px}
+  /* privacy statement */
+  .trust h2{font-size:clamp(36px,5.6vw,68px);line-height:.95;max-width:14em}
+  .trust p{color:var(--body);max-width:40em;margin-top:18px}
 
   /* pricing */
-  .prices{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:760px;margin:0 auto}
-  .price{background:var(--surface);border:1px solid var(--hairline);border-radius:20px;padding:34px 30px;position:relative}
-  .price.pro{border-color:var(--volt)}
-  .price .tag{position:absolute;top:-12px;right:24px;background:var(--volt);color:var(--on-volt);font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 11px;border-radius:999px;text-transform:uppercase}
-  .price h3{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
-  .price .amt{font-size:40px;font-weight:700;margin:10px 0 2px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .price .amt span{font-size:15px;color:var(--muted);font-weight:500}
-  .price .alt{color:var(--muted);font-size:13.5px;margin-bottom:18px}
-  .price ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-top:8px}
-  .price li{font-size:14.5px;color:var(--text);padding-left:26px;position:relative}
-  .price li::before{content:"";position:absolute;left:0;top:7px;width:13px;height:13px;border-radius:3px;
-    background:var(--volt);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/%3E%3C/svg%3E") center/contain no-repeat;
-    mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/%3E%3C/svg%3E") center/contain no-repeat}
-  .price .note{color:var(--muted);font-size:12.5px;margin-top:20px}
+  .prices{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:820px}
+  .price h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .price .amt{font-size:56px;line-height:1;margin:10px 0 4px;font-variant-numeric:tabular-nums}
+  .price .amt span{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:15px;color:var(--muted);font-weight:500;text-transform:none}
+  .price .alt2{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+  .price ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .price li{font-size:15.5px;padding-left:20px;position:relative}
+  .price li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;border-radius:50%;background:var(--muted)}
+  .price.pro{box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 0 80px -30px rgba(198,255,46,.35)}
+  .price .note{color:var(--muted);font-size:14px;margin-top:18px}
   @media(max-width:680px){.prices{grid-template-columns:1fr}}
 
   /* faq */
-  .faq{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
-  .qa{background:var(--surface);border:1px solid var(--hairline);border-radius:16px;padding:22px 24px}
-  .qa h3{font-size:16px;font-weight:600;margin-bottom:8px}
-  .qa p{color:var(--muted);font-size:14.5px}
+  .faq{max-width:760px;border-bottom:1px solid var(--hairline)}
+  details{border-top:1px solid var(--hairline)}
+  summary{list-style:none;cursor:pointer;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:600;font-size:17px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"";width:9px;height:9px;border:solid var(--text);border-width:0 2px 2px 0;transform:rotate(45deg);flex:none;margin-right:4px}
+  details[open] summary::after{transform:rotate(-135deg)}
+  details p{color:var(--body);font-size:16px;padding:0 0 20px;max-width:38em}
 
-  /* final cta */
-  .final{text-align:center;padding:84px 0}
-  .final h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;font-weight:700}
-  .final h2 .v{color:var(--volt)}
-  .final p{color:var(--muted);margin:14px auto 30px;max-width:48ch}
+  /* final */
+  .final{text-align:center;padding:96px 0 104px;position:relative;isolation:isolate;
+    background:radial-gradient(50% 60% at 50% 100%,rgba(198,255,46,.14),transparent 70%)}
+  .final p{color:var(--body);margin:14px auto 26px;max-width:30em}
+  @media(max-width:680px){.final .btn{width:100%}}
 
-  /* footer */
-  footer{border-top:1px solid var(--hairline);padding:40px 0;color:var(--muted);font-size:13.5px}
-  .foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
-  .foot .links{display:flex;gap:22px}
-  .foot .links a{display:inline-block;padding:10px 4px;margin:-10px -4px}
+  footer{border-top:1px solid var(--hairline);padding:28px 0;color:var(--muted);font-size:14px}
+  .foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px}
+  .foot .links{display:flex;gap:6px 22px;flex-wrap:wrap}
+  .foot .links a{display:inline-flex;align-items:center;min-height:44px}
   .foot a:hover{color:var(--text)}
+  .legal{color:var(--muted);font-size:14px;margin-top:22px}
 
-  /* 1.0.2 revamp: the app's own screens carry the page */
-  .phone{display:block;width:100%;height:auto;border-radius:34px;border:1px solid var(--hairline);background:var(--surface);box-shadow:0 30px 80px rgba(0,0,0,.45)}
-  .heroshots{display:flex;justify-content:center;align-items:flex-end;gap:22px;margin:56px auto 0;max-width:820px}
-  .heroshots .phone{width:30%}
-  .heroshots .phone.mid{width:34%;box-shadow:0 30px 90px rgba(198,255,46,.12),0 30px 80px rgba(0,0,0,.5)}
-  @media(max-width:680px){.heroshots{gap:10px;margin-top:38px}.phone{border-radius:18px}}
-  .pillar{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;max-width:940px;margin:0 auto}
-  .pillar + .pillar{margin-top:84px}
-  .pillar .shot{max-width:300px;margin:0 auto;width:100%}
-  .pillar.flip .shot{order:2}
-  .pillar h3{font-size:clamp(22px,2.8vw,30px);letter-spacing:-.015em;font-weight:700;margin:10px 0 12px}
-  .pillar p{color:var(--muted);font-size:16px}
-  .pillar ul{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:10px}
-  .pillar li{padding-left:22px;position:relative;font-size:15px}
-  .pillar li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--volt)}
-  .pillar .kicker{color:var(--volt);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-  @media(max-width:760px){.pillar{grid-template-columns:1fr;gap:28px;text-align:left}.pillar.flip .shot{order:0}.pillar + .pillar{margin-top:60px}.pillar .shot{max-width:250px}}
-  .planshots{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;max-width:900px;margin:0 auto}
-  .planshots figure{margin:0}
-  .planshots figcaption{margin-top:16px}
-  .planshots h3{font-size:17px;font-weight:600;margin-bottom:6px}
-  .planshots p{color:var(--muted);font-size:14.5px}
-  @media(max-width:760px){.planshots{grid-template-columns:1fr;max-width:280px}}
-  .opencard .where{color:var(--text);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+  /* mobile download bar: shown after the hero button scrolls away, hidden near the final section */
+  .dlbar{display:none}
+  @media (max-width:760px) and (min-height:481px){
+    html{scroll-padding-bottom:96px}
+    .dlbar{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:30;
+      padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+      background:#16181C;border-top:1px solid var(--hairline);
+      transform:translateY(100%);visibility:hidden;transition:transform .28s cubic-bezier(.2,.8,.2,1),visibility 0s linear .28s}
+    .dlbar.is-on{transform:none;visibility:visible;transition-delay:0s}
+    .dlbar img{width:40px;height:40px;border-radius:9px;flex:none}
+    .dlbar .t{flex:1;min-width:0;font-size:14.5px;font-weight:600;line-height:1.25}
+    .dlbar .t small{display:block;color:var(--muted);font-weight:400;font-size:13px}
+    .dlbar .btn{min-height:44px;padding:0 22px;border-radius:99px;font-size:15.5px;box-shadow:none}
+  }
+  @media (prefers-reduced-motion:reduce){.dlbar,.dlbar.is-on{transition:none}}
+
+  .pre{opacity:0;transform:translateY(14px)}
+  .pre.is-in{opacity:1;transform:none;transition:opacity .4s ease,transform .4s cubic-bezier(.2,.8,.2,1)}
+  @media print{.pre{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
 
-<!-- The official shield + bolt mark, reused via <use> -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <mask id="bolt-cutout">
-      <rect width="1024" height="1024" fill="white"/>
-      <path d="M604 226 L421 562 L522 562 L412 836 L661 467 L559 467 Z" fill="black"/>
-    </mask>
-    <g id="shield">
-      <path d="M512 138 C418 200 300 220 218 242 C200 247 189 263 190 282 C194 447 234 610 327 740 C376 809 435 858 500 893 C508 897 518 897 526 893 C664 822 766 691 812 520 C834 438 836 350 831 283 C829 263 816 248 797 244 C719 228 620 200 540 139 C532 133 520 132 512 138 Z" fill="#C6FF2E" mask="url(#bolt-cutout)"/>
-    </g>
+    <mask id="bolt-cutout"><rect width="1024" height="1024" fill="white"/><path d="M604 226 L421 562 L522 562 L412 836 L661 467 L559 467 Z" fill="black"/></mask>
+    <g id="shield"><path d="M512 138 C418 200 300 220 218 242 C200 247 189 263 190 282 C194 447 234 610 327 740 C376 809 435 858 500 893 C508 897 518 897 526 893 C664 822 766 691 812 520 C834 438 836 350 831 283 C829 263 816 248 797 244 C719 228 620 200 540 139 C532 133 520 132 512 138 Z" fill="#C6FF2E" mask="url(#bolt-cutout)"/></g>
   </defs>
 </svg>
 
 <header>
   <div class="wrap">
-    <nav>
-      <a class="brand" href="#top">
-        <svg viewBox="0 0 1024 1024"><use href="#shield"/></svg>
-        <span class="word"><b>Compete. Track. Win.</b></span>
-      </a>
+    <nav aria-label="Main">
+      <a class="brand" href="#top"><svg viewBox="0 0 1024 1024" aria-hidden="true"><use href="#shield"/></svg><span>Compete. Track. Win.</span></a>
       <div class="navlinks">
-        <a class="lnk" href="#compete">Compete</a>
-        <a class="lnk" href="#open">Weekly Opens</a>
-        <a class="lnk" href="#train">Train</a>
         <a class="lnk" href="#pricing">Pricing</a>
-        <a class="lnk" href="#faq">FAQ</a>
+        <a class="lnk" href="#faq">Questions</a>
         <a class="lnk" href="/support.html">Support</a>
-        <a class="btn" href="https://apps.apple.com/app/id6759311183">Download</a>
+        <a class="btn sm" href="https://apps.apple.com/app/id6759311183">Get the app</a>
       </div>
     </nav>
   </div>
@@ -219,165 +242,143 @@
 
 <main id="top">
 
-  <!-- HERO -->
   <section class="hero">
     <div class="wrap">
-      <div class="eyebrow">Verified fitness competition &amp; custom training plans</div>
-      <h1>Compete with friends. <span class="v">Train for what is next.</span></h1>
-      <p class="sub">Live leaderboards where only workouts recorded through Apple Health count, and plans built from your own numbers: a Training Plan for your race, a Steps Plan and a private Weight Plan.</p>
-      <div class="cta-row">
-        <a class="btn" href="https://apps.apple.com/app/id6759311183">Download on the App Store</a>
-        <a class="btn ghost" href="#compete">See the app</a>
+      <div>
+        <div class="eyebrow">Fitness challenges for iPhone</div>
+        <h1>Challenge your friends. <span class="v">Only real workouts count.</span></h1>
+        <p class="sub">Group challenges and head-to-head Call Outs on a live leaderboard. Every workout comes from Apple Health. Nobody types in a number.</p>
+        <div class="cta"><a class="btn" id="hero-cta" href="https://apps.apple.com/app/id6759311183">Download on the App Store</a></div>
+        <p class="fine">Free on iPhone &middot; 7 days of Pro included, nothing to buy</p>
+        <div class="deskget"><svg class="qr" role="img" aria-label="QR code: Compete. Track. Win. on the App Store" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges"><rect width="37" height="37" fill="#fff"/><path d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM16 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM23 2h1v1h-1zM25 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM31 2h1v1h-1zM32 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM14 3h1v1h-1zM17 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM34 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM28 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM34 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM17 5h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM25 5h1v1h-1zM26 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM34 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM25 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM34 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM28 7h1v1h-1zM34 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM33 8h1v1h-1zM34 8h1v1h-1zM10 9h1v1h-1zM18 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM26 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM31 11h1v1h-1zM32 11h1v1h-1zM33 11h1v1h-1zM34 11h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM22 12h1v1h-1zM30 12h1v1h-1zM32 12h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM10 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM33 13h1v1h-1zM2 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM18 14h1v1h-1zM22 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM34 14h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM32 15h1v1h-1zM33 15h1v1h-1zM34 15h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM22 16h1v1h-1zM23 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM31 16h1v1h-1zM33 16h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM9 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM23 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM29 17h1v1h-1zM30 17h1v1h-1zM32 17h1v1h-1zM2 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM19 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM27 18h1v1h-1zM29 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM34 18h1v1h-1zM2 19h1v1h-1zM6 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM32 19h1v1h-1zM33 19h1v1h-1zM34 19h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM14 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM20 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM4 21h1v1h-1zM5 21h1v1h-1zM6 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM18 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM31 21h1v1h-1zM32 21h1v1h-1zM33 21h1v1h-1zM4 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM31 22h1v1h-1zM33 22h1v1h-1zM2 23h1v1h-1zM4 23h1v1h-1zM7 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM29 23h1v1h-1zM32 23h1v1h-1zM34 23h1v1h-1zM2 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM11 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM23 24h1v1h-1zM26 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM33 24h1v1h-1zM2 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM10 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM27 25h1v1h-1zM29 25h1v1h-1zM32 25h1v1h-1zM33 25h1v1h-1zM2 26h1v1h-1zM8 26h1v1h-1zM11 26h1v1h-1zM13 26h1v1h-1zM19 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM31 26h1v1h-1zM10 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM19 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM25 27h1v1h-1zM26 27h1v1h-1zM30 27h1v1h-1zM32 27h1v1h-1zM33 27h1v1h-1zM34 27h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM15 28h1v1h-1zM17 28h1v1h-1zM19 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM32 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM17 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM33 29h1v1h-1zM34 29h1v1h-1zM2 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM11 30h1v1h-1zM12 30h1v1h-1zM14 30h1v1h-1zM17 30h1v1h-1zM18 30h1v1h-1zM24 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM33 30h1v1h-1zM2 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM6 31h1v1h-1zM8 31h1v1h-1zM10 31h1v1h-1zM11 31h1v1h-1zM12 31h1v1h-1zM13 31h1v1h-1zM16 31h1v1h-1zM17 31h1v1h-1zM20 31h1v1h-1zM24 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM30 31h1v1h-1zM32 31h1v1h-1zM33 31h1v1h-1zM34 31h1v1h-1zM2 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM15 32h1v1h-1zM17 32h1v1h-1zM18 32h1v1h-1zM20 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM26 32h1v1h-1zM27 32h1v1h-1zM28 32h1v1h-1zM29 32h1v1h-1zM31 32h1v1h-1zM32 32h1v1h-1zM2 33h1v1h-1zM8 33h1v1h-1zM15 33h1v1h-1zM16 33h1v1h-1zM17 33h1v1h-1zM20 33h1v1h-1zM21 33h1v1h-1zM23 33h1v1h-1zM25 33h1v1h-1zM30 33h1v1h-1zM32 33h1v1h-1zM2 34h1v1h-1zM3 34h1v1h-1zM4 34h1v1h-1zM5 34h1v1h-1zM6 34h1v1h-1zM7 34h1v1h-1zM8 34h1v1h-1zM10 34h1v1h-1zM13 34h1v1h-1zM14 34h1v1h-1zM16 34h1v1h-1zM17 34h1v1h-1zM18 34h1v1h-1zM19 34h1v1h-1zM24 34h1v1h-1zM25 34h1v1h-1zM26 34h1v1h-1zM27 34h1v1h-1zM28 34h1v1h-1zM29 34h1v1h-1zM31 34h1v1h-1zM33 34h1v1h-1z" fill="#16181C"/></svg><span>On a computer? Scan with your iPhone camera<br />to open the App Store.</span></div>
       </div>
-      <p class="herofine">Free to download &middot; Every account starts with 7 days of Pro, nothing to buy &middot; Requires an iPhone</p>
-      <div class="heroshots">
-        <img class="phone" src="/img/2-board.jpg" width="660" height="1434" alt="A challenge leaderboard in the app, with sample names" />
-        <img class="phone mid" src="/img/1-compete.jpg" width="660" height="1434" alt="The Compete tab: your challenges and the Weekly Opens" />
-        <img class="phone" src="/img/4-training-plan.jpg" width="660" height="1434" alt="A Training Plan: this week's sessions and the weeks ahead" />
-      </div>
-    </div>
-  </section>
-
-  <!-- COMPETE -->
-  <section class="band" id="compete">
-    <div class="wrap">
-      <div class="sechead">
-        <div class="eyebrow">Compete</div>
-        <h2>Settle it on the <span class="v">leaderboard.</span></h2>
-        <p>Every workout is verified through Apple Health and scored on our servers. Never entered by hand.</p>
-      </div>
-      <div class="pillar">
-        <div class="shot"><img class="phone" loading="lazy" src="/img/1-compete.jpg" width="660" height="1434" alt="The Compete tab" /></div>
-        <div>
-          <div class="kicker">Challenges &amp; Call Outs</div>
-          <h3>Start a challenge, or call one person out.</h3>
-          <p>Pick the activities, set the length and invite your crew. Or send a head-to-head Call Out straight to one person: they accept, and it's on.</p>
-          <ul>
-            <li>Runs, rides, lifts, swims and walks earn effort points</li>
-            <li>Joining a friend's challenge is always free</li>
-            <li>Add a Challenge Note: bragging rights, winner picks the next workout</li>
-          </ul>
-        </div>
-      </div>
-      <div class="pillar flip">
-        <div class="shot"><img class="phone" loading="lazy" src="/img/2-board.jpg" width="660" height="1434" alt="A live leaderboard, with sample names" /></div>
-        <div>
-          <div class="kicker">Live leaderboards</div>
-          <h3>Earned, not typed.</h3>
-          <p>The board updates as verified workouts come in, so the standings are always what people actually did.</p>
-          <ul>
-            <li>No manual entries, no inflated logs</li>
-            <li>No wearable? Daily Steps challenges score from the steps your iPhone counts</li>
-            <li>After a verified workout, Coach reads your numbers and tells you what they mean</li>
-          </ul>
-        </div>
+      <div class="cluster">
+        <div class="device back l" aria-hidden="true"><img src="/img/4-training-plan.webp" width="660" height="1434" alt="" decoding="async" /></div>
+        <div class="device"><img src="/img/2-board.webp" width="660" height="1434" fetchpriority="high" alt="A challenge leaderboard in the app: a podium and ranked points, shown with sample names" /></div>
+        <div class="device back r" aria-hidden="true"><img src="/img/3-train-three-plans.webp" width="660" height="1434" alt="" decoding="async" /></div>
       </div>
     </div>
   </section>
 
-  <!-- THE WEEKLY OPENS: joined inside the app (Compete tab). No codes on the site (Austin 12/1). -->
-  <section class="band" id="open">
+  <div class="facts">
     <div class="wrap">
-      <div class="sechead">
+      <ul>
+        <li><b>Verified through Apple Health</b>No manual entries</li>
+        <li><b>Scored on our servers</b>The board shows what people did</li>
+        <li><b>Read, never written</b>Your health data is never sold</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="sechead" data-reveal>
+        <div class="eyebrow">How it works</div>
+        <h2>Earned, not typed.</h2>
+      </div>
+      <div class="steps">
+        <div class="step" data-reveal><div class="num">1</div><h3>Download and connect Apple Health</h3><p>Sign in and allow Apple Health. That is the whole setup.</p></div>
+        <div class="step" data-reveal><div class="num">2</div><h3>Start a challenge or call someone out</h3><p>Pick the activities, set the length and invite your crew, or send a head-to-head Call Out to one person.</p></div>
+        <div class="step" data-reveal><div class="num">3</div><h3>Work out. The board updates.</h3><p>Runs, rides, lifts, swims and walks score as they land in Apple Health, and heart rate has to back them up.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="open">
+    <div class="wrap">
+      <div class="sechead" data-reveal>
         <div class="eyebrow">The Weekly Opens</div>
-        <h2>No crew required.</h2>
-        <p>Free public challenges every week, no invite needed. Score in one round and you are placed on the next.</p>
+        <h2>No crew yet? Join the Weekly Opens.</h2>
+        <p>Free public challenges with a new round every Monday. Join any day in the app, on the Compete tab, and you are on the board when the next round starts. Each round has 50 places.</p>
       </div>
       <div class="opens">
-        <div class="opencard">
-          <div class="openeyebrow">Daily steps &middot; no watch needed</div>
+        <div class="card" data-reveal>
+          <div class="tag">A free weekly step challenge</div>
           <h3>The Steps - Open</h3>
-          <p>Hit your daily step tier, bank the day and climb the board. Scores from the steps your iPhone counts.</p>
-          <div class="where">A new round every Monday</div>
+          <p>No watch needed. It scores from the steps your iPhone counts.</p>
+          <div class="next" data-next>Next round starts Monday</div>
         </div>
-        <div class="opencard">
-          <div class="openeyebrow">Swim &middot; bike &middot; run &middot; verified</div>
+        <div class="card" data-reveal>
+          <div class="tag">Swim &middot; bike &middot; run</div>
           <h3>The Triathlon - Open</h3>
-          <p>Verified swims, rides and runs score by distance, weighted so each leg of a full-distance race counts about the same.</p>
-          <div class="where">A new round every Monday</div>
+          <p>Verified swims, rides and runs, scored by distance. Heart rate required.</p>
+          <div class="next" data-next>Next round starts Monday</div>
         </div>
       </div>
-      <p class="opensnote">Both Opens are in the app, on the Compete tab. Download, open Compete and tap Join.</p>
-      <p style="text-align:center;margin-top:22px"><a class="btn" href="https://apps.apple.com/app/id6759311183">Download on the App Store</a></p>
+      <div class="after" data-reveal><a class="btn" href="https://apps.apple.com/app/id6759311183">Download on the App Store</a><span>Then open Compete and tap Join.</span></div>
     </div>
   </section>
 
-  <!-- TRAIN -->
-  <section class="band" id="train">
+  <section class="band" id="compete">
     <div class="wrap">
-      <div class="sechead">
-        <div class="eyebrow">Train</div>
-        <h2>A plan built from <span class="v">your own numbers.</span></h2>
-        <p>Run one Training Plan, one Steps Plan and one Weight Plan at the same time. A plan starts the day you make it, and Apple Health fills in each week.</p>
+      <div class="sechead" data-reveal>
+        <div class="eyebrow">Compete</div>
+        <h2>A live workout leaderboard for your friends.</h2>
       </div>
+      <div class="rows">
+        <div data-reveal><h3>Start a challenge in a minute.</h3><p>Friends, coworkers or your gym crew. Up to 10 people free, 50 with Pro. Joining a friend's challenge is always free.</p></div>
+        <div data-reveal><h3>Call one person out.</h3><p>Send a head-to-head Call Out. They accept, and it's on. Add a Challenge Note: bragging rights, or winner picks the next workout.</p></div>
+        <div data-reveal><h3>No watch? Use your iPhone.</h3><p>Daily Steps challenges score from the steps your iPhone counts. Workout challenges need a watch or device that records heart rate to Apple Health.</p></div>
+        <div data-reveal><h3>An honest read after a verified workout.</h3><p>Coach looks at your numbers and tells you what they mean. Training only.</p></div>
+        <div data-reveal><h3>Invited by a friend?</h3><p>Joining is always free. Download the app, then open their invite link again.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="train">
+    <div class="wrap">
       <div class="pillar">
-        <div class="shot"><img class="phone" loading="lazy" src="/img/4-training-plan.jpg" width="660" height="1434" alt="A Training Plan in the app" /></div>
         <div>
-          <div class="kicker">Training Plan</div>
-          <h3>Running, 5K to marathon. Triathlon, sprint to full-distance.</h3>
-          <p>Set your race day. Train builds your weeks from your last four weeks of verified workouts, grows them a little at a time, makes every fourth week lighter and eases off before race day.</p>
-          <ul>
-            <li>Verified workouts fill in each week</li>
-            <li>Hold and drag a session to another day</li>
-            <li>Refresh the weeks ahead when you are ready for a change</li>
-          </ul>
+          <div class="sechead" data-reveal>
+            <div class="eyebrow">Train</div>
+            <h2>A plan built from your own numbers.</h2>
+            <p>Run one Training Plan, one Steps Plan and one Weight Plan at the same time. A plan starts the day you make it.</p>
+          </div>
+          <div class="rows">
+            <div data-reveal><h3>Training Plan</h3><p>Running from 5K to marathon, or triathlon from sprint to full-distance. Your weeks start from your last four weeks of verified workouts, or from a starter level if you are new, and Apple Health fills them in.</p></div>
+            <div data-reveal><h3>Steps Plan</h3><p>Set a daily step goal and build toward it, adding 500 steps a day each week, or hold it steady from day one.</p></div>
+            <div data-reveal><h3>Weight Plan</h3><p>Follow your weekly average toward a goal you set. Seen by you alone: never on a leaderboard, never in a challenge.</p></div>
+          </div>
+          <p class="legal">Train gives general fitness information, not medical advice.</p>
         </div>
-      </div>
-      <div class="planshots" style="margin-top:84px">
-        <figure>
-          <img class="phone" loading="lazy" src="/img/6-steps-plan.jpg" width="660" height="1434" alt="A Steps Plan in the app" />
-          <figcaption><h3>Steps Plan</h3><p>Set a daily step goal and build up to it by 500 steps a week, or hold it steady from day one.</p></figcaption>
-        </figure>
-        <figure>
-          <img class="phone" loading="lazy" src="/img/7-weight-plan.jpg" width="660" height="1434" alt="A Weight Plan in the app, with sample numbers" />
-          <figcaption><h3>Weight Plan</h3><p>Follow your weekly average toward a goal you set. Private: never on a leaderboard, never in a challenge, never seen by anyone else.</p></figcaption>
-        </figure>
-        <figure>
-          <img class="phone" loading="lazy" src="/img/3-train-three-plans.jpg" width="660" height="1434" alt="The Train tab with three plans running" />
-          <figcaption><h3>One of each, at once</h3><p>Your plans sit side by side on the Train tab, each with its own week.</p></figcaption>
-        </figure>
+        <div class="shot" data-reveal><div class="device"><img src="/img/4-training-plan.webp" width="660" height="1434" loading="lazy" decoding="async" alt="A Training Plan in the app: this week's swim, bike and run targets and the weeks ahead" /></div></div>
       </div>
     </div>
   </section>
 
-  <!-- VALUE PROP -->
-  <section class="band">
-    <div class="wrap">
-      <div class="money">
-        <div class="eyebrow">Your data stays yours</div>
-        <h2>Read from Apple Health. Never written. Never sold.</h2>
-        <p>Route maps trim the start and finish by default, and you can hide them entirely. Coach talks about training only: no diet advice, no comment on your weight, and no praise you did not earn.</p>
-      </div>
+  <section class="band trust">
+    <div class="wrap" data-reveal>
+      <div class="eyebrow">Your data</div>
+      <h2 style="margin-top:12px">Read from Apple Health. Never written. Never sold.</h2>
+      <p>Route maps trim your start and finish by default, and you can hide them entirely. Your Weight Plan is seen by you alone.</p>
     </div>
   </section>
 
-  <!-- PRICING -->
-  <section class="band" id="pricing">
+  <section class="band alt" id="pricing">
     <div class="wrap">
-      <div class="sechead">
+      <div class="sechead" data-reveal>
         <div class="eyebrow">Pricing</div>
-        <h2>Free to play. Pro to go deeper.</h2>
-        <p>Every new account gets 7 days of Pro automatically, with nothing to buy and no charge when it ends.</p>
+        <h2>Free to start. Pro when you want more.</h2>
+        <p>Every new account gets 7 days of Pro automatically. Nothing to buy, and no charge when it ends.</p>
       </div>
       <div class="prices">
-        <div class="price">
+        <div class="card price" data-reveal>
           <h3>Free</h3>
           <div class="amt">$0</div>
-          <div class="alt">Everything you need to start.</div>
+          <div class="alt2">Everything you need to compete.</div>
           <ul>
-            <li>Join any challenge, always free</li>
-            <li>Create 1 open challenge at a time, up to 10 people</li>
-            <li>Call Outs, leaderboards &amp; the Weekly Opens</li>
+            <li>Join friends' challenges, always free</li>
+            <li>Create 1 open challenge or Call Out at a time, up to 10 people</li>
+            <li>Leaderboards &amp; the Weekly Opens</li>
             <li>Coach's Read on your verified workouts</li>
             <li>30 days of workout history</li>
-            <li>Every new Training, Steps or Weight Plan open for 14 days</li>
+            <li>Every new plan open for 14 days</li>
           </ul>
         </div>
-        <div class="price pro">
-          <div class="tag">Go deeper</div>
+        <div class="card price pro" data-reveal>
           <h3>Pro</h3>
-          <div class="amt">$7.99<span> / mo</span></div>
-          <div class="alt">or $39.99 / yr</div>
+          <div class="amt">$7.99<span> / month</span></div>
+          <div class="alt2">or $39.99 / year</div>
           <ul>
             <li>Unlimited challenges you create</li>
             <li>Groups of up to 50</li>
@@ -386,75 +387,90 @@
             <li>Splits &amp; heart-rate zones on workouts that record them</li>
             <li>Coach's Read with 90-day trends</li>
           </ul>
-          <div class="note">US prices; prices vary by country or region. Subscription billed through Apple. Renews automatically; cancel anytime in your Apple Account settings.</div>
+          <div class="note">US prices; prices vary by country or region. Billed through Apple. Renews automatically; cancel anytime in your Apple Account settings.</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
   <section class="band" id="faq">
     <div class="wrap">
-      <div class="sechead">
-        <div class="eyebrow">FAQ</div>
-        <h2>Good questions</h2>
+      <div class="sechead" data-reveal>
+        <div class="eyebrow">Questions</div>
+        <h2>Before you download.</h2>
       </div>
       <div class="faq">
-        <div class="qa">
-          <h3>Do I need a wearable?</h3>
-          <p>No. Workouts that land in Apple Health, from a watch or any connected device, sync automatically. Without a wearable you can compete in Daily Steps challenges and run a Steps Plan straight from your iPhone.</p>
-        </div>
-        <div class="qa">
-          <h3>Is it free?</h3>
-          <p>Yes. Joining challenges, Call Outs, leaderboards and the Weekly Opens are free; the free tier limits how many open challenges you create. Every new plan is open for 14 days. Pro ($7.99 a month or $39.99 a year) adds unlimited challenges, bigger groups, deeper history and plans that stay open.</p>
-        </div>
-        <div class="qa">
-          <h3>How do I join the Weekly Opens?</h3>
-          <p>In the app. Open the Compete tab and tap Join on The Steps - Open or The Triathlon - Open. A new round starts every Monday.</p>
-        </div>
-        <div class="qa">
-          <h3>When does a plan start?</h3>
-          <p>The day you make it. If that is mid-week, the rest of this week is a short first week and the full weeks follow from Monday.</p>
-        </div>
-        <div class="qa">
-          <h3>Who can see my weight?</h3>
-          <p>Only you. Weight is never shown on a leaderboard, in a challenge or to other people, and Coach never sees it.</p>
-        </div>
-        <div class="qa">
-          <h3>How do you stop cheating?</h3>
-          <p>Every workout is recorded by a device, your watch, a connected fitness app or your iPhone's step count, and scored on our servers. No manual entries, no typed-in numbers.</p>
-        </div>
-        <div class="qa">
-          <h3>Is Train medical advice?</h3>
-          <p>No. Train gives general fitness information, not medical advice.</p>
-        </div>
+        <details><summary>Can I do a step challenge without a watch?</summary><p>Yes. Daily Steps challenges and the Steps Plan run on the steps your iPhone counts. Workout challenges need a watch or device that records heart rate to Apple Health.</p></details>
+        <details><summary>Is it free?</summary><p>Yes. Joining a friend's challenge is free, and you can create one open challenge or Call Out at a time with up to 10 people. Pro is $7.99 a month or $39.99 a year for unlimited challenges, groups of up to 50 and plans that stay open.</p></details>
+        <details><summary>Can someone type in a workout they did not do?</summary><p>No. There is no manual entry. Only workouts recorded through Apple Health count, and scoring happens on our servers.</p></details>
+        <details><summary>How do I join the Weekly Opens?</summary><p>In the app. Open the Compete tab and tap Join, any day. You are on the board when the next round starts on Monday.</p></details>
+        <details><summary>Who can see my weight?</summary><p>Only you. It is never on a leaderboard or in a challenge.</p></details>
       </div>
     </div>
   </section>
 
-  <!-- FINAL CTA -->
-  <section class="final">
+  <section class="final" data-dlbar-stop>
     <div class="wrap">
-      <h2>Compete. Track. <span class="v">Win.</span></h2>
-      <p>Call out your first rival, or start a plan today.</p>
+      <h2>Your crew is one invite away.</h2>
+      <p>Start a challenge, call someone out, or join this week's Open.</p>
       <a class="btn" href="https://apps.apple.com/app/id6759311183">Download on the App Store</a>
-      <p class="herofine">Free to download &middot; Requires an iPhone</p>
+      <p class="fine">Free on iPhone &middot; 7 days of Pro included</p>
     </div>
   </section>
 
 </main>
 
-<footer>
+<footer data-dlbar-stop>
   <div class="wrap foot">
-    <div>© 2026 Compete. Track. Win. · Founded in Yardley, PA</div>
+    <div>&copy; 2026 Compete. Track. Win.</div>
     <div class="links">
       <a href="/support.html">Support</a>
-      <a href="mailto:leadership@compete-track-win.com">Contact</a>
-      <a href="/privacy">Privacy</a>
-      <a href="/terms">Terms</a>
+      <a href="mailto:leadership@compete-track-win.com">leadership@compete-track-win.com</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
     </div>
   </div>
 </footer>
 
+<div class="dlbar" id="dlbar">
+  <img src="/img/icon-72.png" width="72" height="72" alt="" />
+  <div class="t">Compete. Track. Win.<small>Free on the App Store</small></div>
+  <a class="btn" href="https://apps.apple.com/app/id6759311183" aria-label="Download on the App Store">Get</a>
+</div>
+
+<script>
+(function(){
+  // Next Weekly Opens round: the coming Monday on the America/New_York calendar (rounds are New York weeks).
+  try{
+    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(new Date()),o={};
+    p.forEach(function(x){o[x.type]=+x.value;});
+    var d=new Date(Date.UTC(o.year,o.month-1,o.day)),add=(8-d.getUTCDay())%7||7;
+    d.setUTCDate(d.getUTCDate()+add);
+    var label="Next round starts Monday, "+d.toLocaleDateString("en-US",{timeZone:"UTC",month:"long",day:"numeric"});
+    document.querySelectorAll("[data-next]").forEach(function(el){el.textContent=label;});
+  }catch(e){}
+  if(!("IntersectionObserver" in window))return;
+  var bar=document.getElementById("dlbar"),cta=document.getElementById("hero-cta");
+  if(bar&&cta){
+    var past=false,stops=new Map();
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.target===cta)past=!e.isIntersecting&&e.boundingClientRect.top<innerHeight/2;
+        else stops.set(e.target,e.isIntersecting);
+      });
+      var blocked=false;stops.forEach(function(v){if(v)blocked=true;});
+      bar.classList.toggle("is-on",past&&!blocked);
+    });
+    io.observe(cta);
+    document.querySelectorAll("[data-dlbar-stop]").forEach(function(el){io.observe(el);});
+  }
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("is-in");rv.unobserve(e.target);}});},{rootMargin:"0px 0px 0px 0px"});
+  document.querySelectorAll("[data-reveal]").forEach(function(el){
+    if(el.getBoundingClientRect().top<innerHeight)return;
+    el.classList.add("pre");rv.observe(el);
+  });
+})();
+</script>
 </body>
 </html>
