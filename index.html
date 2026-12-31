@@ -127,6 +127,8 @@
   @media(max-width:760px){.trio{grid-template-columns:1fr;gap:0}.trio li{padding:16px 0}}
   .next{display:inline-flex;align-items:center;gap:9px;margin-top:20px;color:var(--text);font-size:15px;font-weight:600}
   .next::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--volt)}
+  .opencta{margin-top:26px}
+  @media(max-width:680px){.opencta .btn{width:100%}}
 
   /* two-column feature */
   .pillar{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
@@ -233,7 +235,7 @@
         <div data-reveal>
           <div class="sechead">
             <h2>Training for a race?</h2>
-            <p>Running from 5K to marathon, triathlon from sprint to full distance. Your weeks are built from your own recorded workouts.</p>
+            <p>Running from 5K to marathon, triathlon from sprint to full distance. Your weeks start from your own recorded workouts.</p>
           </div>
           <p class="legal">Train gives general fitness information, not medical advice.</p>
         </div>
@@ -242,12 +244,13 @@
     </div>
   </section>
 
-  <section class="band" id="open">
+  <section class="band" id="open" data-dlbar-stop>
     <div class="wrap">
       <div class="sechead" data-reveal>
         <h2>No crew yet?</h2>
         <p>Join the Weekly Opens: free public challenges, with a new round every Monday.</p>
         <div class="next" data-next>Next round starts Monday</div>
+        <div class="opencta"><a class="btn" href="https://apps.apple.com/app/id6759311183">Install on iPhone</a></div>
       </div>
     </div>
   </section>
